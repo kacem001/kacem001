@@ -3,7 +3,7 @@
   <img src="assets/banner.svg" width="100%" alt="Hi, I'm Kacem El Amine Latrach, AI engineering student. A spiral galaxy turns slowly beside the name.">
 </picture>
 
-<br>
+<br><br>
 
 I'm a final-year engineering student in Artificial Intelligence at Badji Mokhtar Annaba University in Algeria.
 
